@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "generatedAtUtc": "2026-11-19T19:54:22Z",
+  "generatedAtUtc": "2026-11-28T14:45:25Z",
   "adapters": [
     {
       "adapterId": "space-engineers",
@@ -26,42 +26,43 @@
             "url": "https://komandio-labs.github.io/kontrol-adapters/packages/space-engineers/1.0.3/kontrol-adapter-space-engineers-1.0.3-win-x64.zip",
             "architecture": "x64"
           },
-          "gameProductVersion": "1.211",
+          "gameProductVersion": "1.211.019",
           "gameBuildIdentity": {
             "platform": "steam",
             "platformAppId": "244850",
-            "platformBuildId": "26329893",
-            "productVersion": "1.211",
+            "platformBuildId": "26815036",
+            "productVersion": "1.211.019",
             "isProductVersionMeaningful": true,
             "fingerprintBuildId": null
           },
           "assemblies": {
             "VRage.dll": {
               "fileVersion": "1.0.0.0",
-              "sha256": "56B86CA4C3AED0689C2A0090E770F6087E7CC02BC47A45D7FF7F5902CD504AE3",
+              "sha256": "E5A9C3BF6D8170CC15F65434653FB6EECA2BAA1B7E19F292AE7B42CEA0E160F9",
               "mvid": "e21d70ba-0b6c-4180-ba72-c53f55b1a87a"
             },
             "VRage.Game.dll": {
               "fileVersion": "1.0.0.0",
-              "sha256": "A82E5D31E001AAD9CD1D0C9A97A59831F6A6BCA113C9EA29F169AB19A8F6B90D",
+              "sha256": "B8D8FDDFAF62BC246A60C81C60135F46DBA8FE226BDCB2DB233A4C27FCE3E559",
               "mvid": "e66d41fe-11d7-4448-be54-435613698732"
             },
             "VRage.Math.dll": {
               "fileVersion": "1.0.0.0",
-              "sha256": "980215E712558A7B2C09971BB21460294E8E122F78FD022F30C3E32350E5A972",
+              "sha256": "FE9422FB16B10EC4294EDBED1B7F4CFD3DA3D39D5C2505E0DD3847ACEB10382E",
               "mvid": "bc5e2c0d-bd42-4ae8-950a-9257cc780556"
             },
             "Sandbox.Game.dll": {
               "fileVersion": "0.1.1",
-              "sha256": "EA7B202437A3342645747E7E9E7BB1B3275DC8C45B839F51B0C6A8079BD332AD",
-              "mvid": "937e6208-cdbd-4a7d-a798-a01dbbeefd09"
+              "sha256": "FD7D520416CB58EF6AC19D34FC7A08F4E6B382807B06898E1D250D4321254000",
+              "mvid": "2d5f8e09-3931-4a8f-8d1c-27fb5d1fece1"
             }
           },
           "verifiedGameVersions": [
+            "1.211.019",
             "1.211",
             "1.210.014"
           ],
-          "signature": "zXSl\u002BpL0tcDzMDBFEjRc/KMgMvpeMphsmaEk/FArgSoVS9tpCUVO8n3B9c9\u002BdcUhXsh\u002BXx3D\u002BOYC/Aq/H8jpZQ==",
+          "signature": "gMN6KAi/Wzp526h/gyPdA3mB3or7KGIqhq9B/4g9CeDBfodw\u002BjD0eOXJJiu432uFm9g2pODClGPGPdbZz1wpqQ==",
           "status": "current"
         },
         {
@@ -116,7 +117,7 @@
           "verifiedGameVersions": [
             "1.210.014"
           ],
-          "signature": "hU3ctkXceesbEwSy3IQCzy27u31deCjSbYy6cKLdOsb1KU2JR7zLROSOQfbbvQdpyCtV5PhN7UATKWKTFXMKOw==",
+          "signature": "k7fUqSvjFDpU17\u002BAstfYexJZdjlZu\u002BAsd1AWeeHcqqohtVStAnT7lja5Blup17eEf\u002BbzxFZZ5yPLY7f/7JbMKQ==",
           "status": "superseded"
         },
         {
@@ -171,7 +172,7 @@
           "verifiedGameVersions": [
             "steam-build-24675677"
           ],
-          "signature": "iKsr0Os33zENWyn87DONZssCg3dGA/9qmPto/UiXTRBgLVl7dNJAJ2vfT3GhNhQ36wKImXk/ZR7q7NmQG4zwVA==",
+          "signature": "\u002BxvRCla\u002BB7MtaI0qY56M6Geqeh6AI4TElsCgOXaEznbbfLtV0zv6Lmxu\u002BWhqTFEcAQV5ifRxQ1hLGLCziSIZ1g==",
           "status": "superseded"
         },
         {
@@ -226,7 +227,7 @@
             "isProductVersionMeaningful": false,
             "fingerprintBuildId": null
           },
-          "signature": "gF6C3Lq6/ZqH0f1e7K9aWYlboz9GVgBgsiowBbL35IBBRY5dZA7oBGQjw\u002BLATQVyLTYIAC5EB1yhdx5cNCzfyg==",
+          "signature": "tNqhVTnVWSB3kV0CEmph9DRdIiZHKVim06Ao7/lZbOEOAYclEE\u002BDj7f6C7K8T8dxgqwOBy5zKVBo0FlVfQaedg==",
           "status": "superseded"
         }
       ]
@@ -284,7 +285,7 @@
           "verifiedGameVersions": [
             "4.0.0.3169"
           ],
-          "signature": "NdEN3RiopLq6PKJu3Qw1iSjZUV7/8qL3wyEAOEUONUZruWsP\u002BDbytrWKJ69iKTwnlNlpSWRnu5Nm\u002BtY2hBVbBQ==",
+          "signature": "SJCJWaYTWhlpNuzuNsZmnFJZI2xg/JckeBEqyYvHJSVcpMrejh\u002BpsqM5jr\u002BZ1tLSi7C6K5OFpkZoJl06TYDmpQ==",
           "status": "current"
         },
         {
@@ -336,7 +337,7 @@
             "4.0.0.3165",
             "4.0.0.3159"
           ],
-          "signature": "v8VKwsIEn8tPLhZzWx4W0S56ls8WUjZZysSWCAcwyG9M6oWrC4jRQ2j\u002BKWnVSm/aOH4OQejqcJ9g4PrZbgsDqA==",
+          "signature": "NsPWOmyiacWjuNaL9ZrEKkSICDj1wxeUcUKpkND8RPLJdskYm8lOEdd6AakGk848jMprU9IO0Kp/tAUIg7MshQ==",
           "status": "superseded"
         },
         {
@@ -386,7 +387,7 @@
           "verifiedGameVersions": [
             "2.4.0.95"
           ],
-          "signature": "UJG5uuBXv3U7lIg4i2gxjAOTyNnap90Hjf0Pm8YoEBYTSiwGilrUBy6xQd6U5d/AFiovhKYN/8vksfaIehCU4A==",
+          "signature": "bLTVsyL5r6Wr/VIO8QCpPBgZXvAVzVi7MOsjU4IP0SVnPevmmNqs/73xzN5zxgfzx/dd\u002B1LoVH98AKx/5CfiWw==",
           "status": "superseded"
         },
         {
@@ -436,7 +437,7 @@
             "isProductVersionMeaningful": true,
             "fingerprintBuildId": null
           },
-          "signature": "1J3\u002B0FKGIAqZgEfKxl/qHQyOij6Z93l5P1IxzzfkTsZx\u002BXjEHW5MMcyuHtFShy\u002BzsK9i2Da47A2Z4D4zh8b\u002Bgw==",
+          "signature": "Y6/vPhCC68LnRZ\u002BVggaMwYqF14\u002BzTRmBqcUw7gGpXjaIPnwYsFUgPmA5JNnNA5VBgBQxZyCEKK4T0eqtpiwwdg==",
           "status": "superseded"
         },
         {
@@ -487,7 +488,7 @@
             "isProductVersionMeaningful": false,
             "fingerprintBuildId": null
           },
-          "signature": "Rcsvj4668IMXug81c7sM5Lwt2\u002BIMAE9mpiP8h6wgV8eg1K2jlNMrIR1hwSk9\u002BHpHt48438VLrR50bw9HaKf64A==",
+          "signature": "mn\u002B1nziMJ76RuIui5aSfAsYNl\u002Bwr2OyJiOdC/8UN1DrvdX\u002BBvG2G0utKcr2/mrvJsCOWV3dFBrdS9ihoCoI96Q==",
           "status": "superseded"
         },
         {
@@ -538,7 +539,7 @@
             "isProductVersionMeaningful": false,
             "fingerprintBuildId": null
           },
-          "signature": "WqTesZnoXu/pBlsQ7jNRlygCgchDWelkhQKivG4SOOGmAdY4iZ3baWCvXVcSay1uJoBYoKTYKMu5eGFBKM7kLA==",
+          "signature": "dJuexQrXTY/no4ziJpWkPTO5UzNeyDFckCMoA1qQNsyXoxboq/sisPEO5HdXFXbP1gb6UrkzevShvYxhdhrd0Q==",
           "status": "superseded"
         },
         {
@@ -591,7 +592,7 @@
             "isProductVersionMeaningful": false,
             "fingerprintBuildId": null
           },
-          "signature": "meBzajAQxf/OKh37kvs\u002Bi5kUaegxjPfzIPH7jFuOFns3ErG4QVzx9Fe4iz9kkoOmdWTae7liAF\u002BAEAscyFz5lg==",
+          "signature": "TLjfWf7RExPrY6\u002BTZdpSJcmgmaA0JTHEBjEp/3YTc2ATv7GLRQqahhmt0YLqS5Peysctcj7ujH1VpBL0GJN3zg==",
           "status": "superseded"
         },
         {
@@ -631,11 +632,11 @@
             "2.4.0.77",
             "2.3.0.2798"
           ],
-          "signature": "DknZniNlukKQaUmIw5wZ61OsmLmNzb62BS41u1fMnmfPTkSQOnojIAhte2q4zFBXR2K31b\u002B7hfDggqbB8jhaJg==",
+          "signature": "rIsHbPB6i\u002BMWzAzlaSEFkbkImKZMy8rfnD1rzXtc4PPe3MQ64O0svz8aGYVUHER75CdRDArt1AKBrBQmor39Hg==",
           "status": "superseded"
         }
       ]
     }
   ],
-  "signature": "z6aufZX22DMNA1bWSeM7DbO0pO6\u002BbPAsdJSOJche8PCrmJEHygQWoYwoRl4/baOIqvOEFcZ8TZuMVnd9vC3wEQ=="
+  "signature": "IWwi\u002B7GdeJq01fjh0x97sC66xSSbfufVvLxiQPRSGNsG/cwn0eDyQhUArbwEx6USdOz2A2\u002BPzB8eHKgg\u002Be977A=="
 }
