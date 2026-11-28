@@ -13,12 +13,12 @@
   "architectures": [
     "x64"
   ],
-  "gameProductVersion": "1.211",
+  "gameProductVersion": "1.211.019",
   "gameBuildIdentity": {
     "platform": "steam",
     "platformAppId": "244850",
-    "platformBuildId": "26329893",
-    "productVersion": "1.211",
+    "platformBuildId": "26815036",
+    "productVersion": "1.211.019",
     "isProductVersionMeaningful": true,
     "fingerprintBuildId": null
   },
