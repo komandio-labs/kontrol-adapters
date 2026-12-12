@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../../../schemas/compatibility-record-v2.schema.json",
+  "schemaVersion": 2,
+  "adapterId": "space-engineers-2",
+  "slug": "space-engineers-2",
+  "adapterVersion": "0.4.3",
+  "adapterPackageSha256": "26C422A3D941D1F8AE752459308879B48963A4F8B27922B7EB6514E86FE8CE94",
+  "game": {
+    "product": "Space Engineers 2",
+    "productVersion": "4.1.1.97",
+    "steamBuildId": "27325098",
+    "buildIdentity": {
+      "platform": "steam",
+      "platformAppId": "1133870",
+      "platformBuildId": "27325098",
+      "productVersion": "4.1.1.97",
+      "isProductVersionMeaningful": true,
+      "fingerprintBuildId": null
+    },
+    "relevantAssemblies": {
+      "Game2.Client.dll": {
+        "fileVersion": "4.1.1.97",
+        "sha256": "40644489F96986EEC23FB24BF982231C039A2B71FDA1516E639EC99A7272A88B",
+        "mvid": "1918c437-db5f-4c74-8188-26156f7ce4a8"
+      },
+      "VRage.Core.dll": {
+        "fileVersion": "4.1.1.97",
+        "sha256": "7CFB4B9B55AA1BA3B7592724300A7A7A4574E4858E261EC87701061093698EB3",
+        "mvid": "ca9f3df9-5c0c-4b5b-896e-79f8d27e4944"
+      },
+      "VRage.Library.dll": {
+        "fileVersion": "4.1.1.97",
+        "sha256": "CD19F555553000FBF3165EFEF48DA435436F30834DF37453A7A0A6F0E63E257E",
+        "mvid": "2c3fde21-86f7-4949-b40c-756f547f2bca"
+      }
+    }
+  },
+  "validation": {
+    "date": "2026-12-12",
+    "result": "tested",
+    "automatedTests": "passed",
+    "manualChecklist": "passed",
+    "limitations": [
+      "Experimental integration against Space Engineers 2 private runtime APIs. Revalidate after every game update.",
+      "User-confirmed manual testing used the exact published adapter package SHA-256 recorded in this attestation; only Steam app 1133870, product 4.1.1.97, build 27325098 is covered."
+    ]
+  }
+}

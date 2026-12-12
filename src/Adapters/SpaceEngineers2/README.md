@@ -102,7 +102,7 @@ maintaining the adapter across game updates.
 | Steam application ID | `1133870` |
 | Game binary directory | `<SE2 installation>\Game2` |
 | Adapter version | `0.4.3` |
-| Current supported game version | `4.0.0.3169` |
+| Current supported game version | `4.1.1.97` |
 | SDK contract version | `1.5.0` |
 | Adapter input schema | Version `9` |
 | Adapter target framework | `net9.0` |
@@ -118,12 +118,13 @@ are scoped to the cockpit control context. Movement, systems, camera, cruise,
 and toolbar actions are read from the cockpit input path; fire and reload are
 also routed through SE2's active tool handler. The metadata does not detect the
 active game target. Adapter `0.4.3` passed user-confirmed manual testing on
-game build `4.0.0.3169` / Steam build `26536832`.
+game build `4.1.1.97` / Steam build `27325098`. Automated compatibility
+validation passed against the local references for this build.
 
 The exact tested package hash and assembly fingerprints are recorded in
-`compatibility/game-builds/4.0.0.3169-adapter-0.4.3.json`. Adapter `0.4.2`
-also has a separate compatibility record for this build. The prior
-`4.0.0.3165` build remains recorded in
+`compatibility/game-builds/4.1.1.97-adapter-0.4.3.json`. The previous
+`4.0.0.3169` build remains recorded separately for adapter `0.4.3` and `0.4.2`.
+The `4.0.0.3165` build remains recorded in
 `compatibility/game-builds/4.0.0.3165-adapter-0.4.2.json`; the earlier
 `4.0.0.3159` build remains recorded in
 `compatibility/game-builds/4.0.0.3159-adapter-0.4.2.json`.
@@ -516,3 +517,4 @@ and is checked by `scripts/kontrol_adapters.py validate`.
 | 2026-10-27 | `4.0.0.3165` | `26163761` | `0.4.2` | tested |
 | 2026-11-10 | `4.0.0.3169` | `26536832` | `0.4.2` | tested |
 | 2026-11-10 | `4.0.0.3169` | `26536832` | `0.4.3` | tested |
+| 2026-12-12 | `4.1.1.97` | `27325098` | `0.4.3` | tested |

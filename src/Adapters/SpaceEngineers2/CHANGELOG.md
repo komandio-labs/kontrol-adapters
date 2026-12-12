@@ -5,6 +5,14 @@
 - Adds compatibility with Space Engineers 2 `4.0.0.3169` (Steam build
   `26536832`).
 
+## Supported game version update — 2026-12-12
+
+- Adds tested compatibility evidence for the existing adapter `0.4.3` package
+  on Space Engineers 2 `4.1.1.97` (Steam build `27325098`).
+- The exact published adapter package remains unchanged.
+- Automated compatibility validation passed, and the user confirmed manual
+  testing of the published package on this build.
+
 ## Supported game version update — 2026-10-27
 
 - Updates adapter `0.4.2` compatibility metadata to Space Engineers 2
