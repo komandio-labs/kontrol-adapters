@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../../../schemas/compatibility-record-v2.schema.json",
+  "schemaVersion": 2,
+  "adapterId": "space-engineers",
+  "adapterVersion": "1.0.3",
+  "adapterPackageSha256": "D344D75FD48D690B486AD9C6D494E233FC7670794F4890E18595B385727D418E",
+  "game": {
+    "product": "Space Engineers",
+    "buildIdentity": {
+      "platform": "steam",
+      "platformAppId": "244850",
+      "platformBuildId": "26815036",
+      "productVersion": "1.211.019",
+      "isProductVersionMeaningful": true,
+      "fingerprintBuildId": null
+    },
+    "relevantAssemblies": {
+      "VRage.dll": {
+        "fileVersion": "1.0.0.0",
+        "sha256": "E5A9C3BF6D8170CC15F65434653FB6EECA2BAA1B7E19F292AE7B42CEA0E160F9",
+        "mvid": "e21d70ba-0b6c-4180-ba72-c53f55b1a87a"
+      },
+      "VRage.Game.dll": {
+        "fileVersion": "1.0.0.0",
+        "sha256": "B8D8FDDFAF62BC246A60C81C60135F46DBA8FE226BDCB2DB233A4C27FCE3E559",
+        "mvid": "e66d41fe-11d7-4448-be54-435613698732"
+      },
+      "VRage.Math.dll": {
+        "fileVersion": "1.0.0.0",
+        "sha256": "FE9422FB16B10EC4294EDBED1B7F4CFD3DA3D39D5C2505E0DD3847ACEB10382E",
+        "mvid": "bc5e2c0d-bd42-4ae8-950a-9257cc780556"
+      },
+      "Sandbox.Game.dll": {
+        "fileVersion": "0.1.1",
+        "sha256": "FD7D520416CB58EF6AC19D34FC7A08F4E6B382807B06898E1D250D4321254000",
+        "mvid": "2d5f8e09-3931-4a8f-8d1c-27fb5d1fece1"
+      }
+    }
+  },
+  "validation": {
+    "date": "2026-11-28",
+    "result": "tested",
+    "automatedTests": "passed",
+    "manualChecklist": "passed",
+    "limitations": [
+      "The adapter uses a narrowly scoped Harmony prefix at MyShipController's final control commit plus native camera, toolbar, and leave-control paths.",
+      "Weapons, toolbar pages, and mods that replace control ownership are not supported.",
+      "The user confirmed completion of the manual checklist for adapter 1.0.3 on Steam app 244850, product 1.211.019, build 26815036 using the catalog-served package SHA-256 recorded in this attestation; no other builds are covered."
+    ]
+  }
+}

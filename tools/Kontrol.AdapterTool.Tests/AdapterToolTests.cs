@@ -510,9 +510,13 @@ public class AdapterToolTests
             AdapterRelease.UpdateDescriptors(root, releasesDir);
 
             var updated = JsonNode.Parse(File.ReadAllText(descPath))!.AsObject();
-            updated["verifiedGameVersions"]!.AsArray().Select(v => v!.GetValue<string>()).ShouldContain("1.211");
-            updated["gameProductVersion"]!.GetValue<string>().ShouldBe("1.211");
-            updated["gameBuildIdentity"]!["platformBuildId"]!.GetValue<string>().ShouldBe("26329893");
+            var verified = updated["verifiedGameVersions"]!.AsArray().Select(v => v!.GetValue<string>()).ToArray();
+            verified.ShouldContain("1.211.019");
+            verified.ShouldContain("1.211");
+            verified.ShouldContain("1.210.014");
+            updated["gameProductVersion"]!.GetValue<string>().ShouldBe("1.211.019");
+            updated["gameBuildIdentity"]!["platformBuildId"]!.GetValue<string>().ShouldBe("26815036");
+            updated["gameBuildIdentity"]!["productVersion"]!.GetValue<string>().ShouldBe("1.211.019");
             updated["package"]!["sha256"]!.GetValue<string>().ShouldBe("D344D75FD48D690B486AD9C6D494E233FC7670794F4890E18595B385727D418E");
         }
         finally
